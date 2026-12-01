@@ -24,6 +24,7 @@ export function statusStyle(status: string): Style | undefined {
       return 'yellow';
     case 'failed':
     case 'disabled':
+    case 'revoked':
       return 'red';
     case 'draft':
       return 'dim';

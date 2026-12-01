@@ -11,8 +11,8 @@ importers:
         specifier: 15.0.0
         version: 15.0.0(commander@15.0.0)
       bulkit:
-        specifier: ^0.2.0
-        version: 0.2.0
+        specifier: ^0.2.1
+        version: 0.2.1
       commander:
         specifier: 15.0.0
         version: 15.0.0
@@ -893,10 +893,10 @@ packages:
         integrity: sha512-kFL68AG6ajd8fg248zwM9GQrUWEp79gsmjum34OEXjs4yHuUMZfYKwOLW9GMmB4oNvVrj+EAGxsP7ye2UR9UlA==,
       }
 
-  bulkit@0.2.0:
+  bulkit@0.2.1:
     resolution:
       {
-        integrity: sha512-sR2VkMVfAflOnfoi5z8OjoX5BLXpMa3sWSf1dYyOhv5NkAeBqVxCLh1q+wRbEfJqyPTU7UdY0eCR7x4z3yUWBQ==,
+        integrity: sha512-SsnKRNqGygeuO14FCFLkXoG7RwiNxR7GHpaA9BlThdvmuwkWNyR9wKg5p4cMoOX8/PvenO7S2N2Qqgy+2PtG5g==,
       }
     engines: { node: ">=22" }
 
@@ -1542,6 +1542,7 @@ packages:
         integrity: sha512-PyCsiScaelhxBGzL8dyeJkLqvRZycoh78R31Vrt/WqYrm0hMFoKwIw/X7Dx5mBKLWAMlV9I9HEyBOHnj2gZVyw==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.19.0:
     resolution:
@@ -1549,6 +1550,7 @@ packages:
         integrity: sha512-uymAKHjDuaP4BEpkXC/BSLz4DUEF5oArZ5AuD3888nb2miChjWSgpPdojEJxm3pjpXkgUaCRJQyNAbnMN33wHg==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-core@0.19.0:
     resolution:
@@ -1556,6 +1558,7 @@ packages:
         integrity: sha512-kYK9e1XdfirNhkipzW0wmMcSWcVF/CWnuugodfVYRCUwvoBefweL9HzB96OiKEhsx78V5WbUxbJqlizMX869Qg==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.19.0:
     resolution:
@@ -1563,6 +1566,7 @@ packages:
         integrity: sha512-XrBh9ZiQK5mJVRxZBAvD6LwRyAYrK3MFtH3+onyuxFL5hFD44EC3QOmIC1FjTj6H2MMwq46/NAI+NZxLZPZgxg==,
       }
     engines: { node: ">=14.18.0" }
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
 snapshots:
   "@babel/helper-string-parser@7.29.11": {}
@@ -1974,7 +1978,7 @@ snapshots:
       estree-walker: 3.0.3
       js-tokens: 10.0.0
 
-  bulkit@0.2.0: {}
+  bulkit@0.2.1: {}
 
   cac@7.1.0: {}
 

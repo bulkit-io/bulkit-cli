@@ -125,6 +125,7 @@ export function channel(overrides: Partial<Channel> = {}): Channel {
     name: 'Acme',
     username: 'acme',
     needsReconnect: false,
+    revokedAt: null,
     metricsStatus: 'reporting',
     manageStatus: 'available',
     continuationStatus: 'available',
