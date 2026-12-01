@@ -87,5 +87,8 @@ export function channelsCommand(context: MakeContext) {
 }
 
 function channelStatus(channel: Channel): string {
+  // Revoked by its owner at the platform: its platform data was deleted, so
+  // only the owner reconnecting it in the app brings it back.
+  if (channel.revokedAt) return 'revoked';
   return channel.needsReconnect ? 'needs reconnect' : 'ok';
 }
